@@ -2,10 +2,10 @@
     "pack": {
         "pack_format": 121,
         "min_format": 121,
-        "max_format": 121,
+        "max_format": 129,
         "supported_formats": [
             121,
-            121
+            129
         ],
         "description": [
             {
